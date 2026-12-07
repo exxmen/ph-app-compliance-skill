@@ -27,7 +27,6 @@ npx skills add exxmen/ph-app-compliance-skill -g -y
 | Payroll, timekeeping, and gig work | PD 442 (Labor Code), DOLE D.O. 174, PD 851, RA 11165, RA 11313, RA 11058 | Payslip itemization, 10% NSD, 13th month pay, 3-year vs. 10-year retention, misclassification flags |
 | Regulated sectors | BSP, SEC, IC, NTC, FDA, DOH | Licensing triggers for payments, lending, insurance, telecom, and health products |
 | Cybercrime, fraud, and UGC safety | RA 10175, RA 12010 (AFASA), RA 11930 (OSAEC) | Tamper-evident logs, step-up MFA and fraud holds, UGC reporting and moderation |
-| Data privacy quick-check | RA 10173 (Data Privacy Act), NPC Circular 16-03 | Lawful basis, DPO/PIC notice, 72-hour breach reporting, retention limits |
 
 ## Optional companion skills
 

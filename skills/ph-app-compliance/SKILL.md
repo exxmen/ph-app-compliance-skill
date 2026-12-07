@@ -1,6 +1,6 @@
 ---
 name: ph-app-compliance
-description: Engineering-focused Philippine app compliance checklist and statutory trigger review. Covers RA 11967 (Internet Transactions Act / DTI), RA 7394 (Consumer Act), RA 8792 (E-Commerce Act), RA 11976 (EOPT Act / BIR e-invoicing, EIS, CAS/PTU, PHP 500 threshold), DOLE / Labor Code (PD 442, payroll, 13th month, gig/contractor flags, Telecommuting RA 11165, Safe Spaces RA 11313), BSP/SEC/IC/NTC/FDA licensing triggers, RA 10175 (Cybercrime), RA 12010 (AFASA), RA 11930 (OSAEC), and an inline RA 10173 (Data Privacy Act) quick-check.
+description: Engineering-focused Philippine app compliance checklist and statutory trigger review. Covers RA 11967 (Internet Transactions Act / DTI), RA 7394 (Consumer Act), RA 8792 (E-Commerce Act), RA 11976 (EOPT Act / BIR e-invoicing, EIS, CAS/PTU, PHP 500 threshold), DOLE / Labor Code (PD 442, payroll, 13th month, gig/contractor flags, Telecommuting RA 11165, Safe Spaces RA 11313), BSP/SEC/IC/NTC/FDA licensing triggers, RA 10175 (Cybercrime), RA 12010 (AFASA), and RA 11930 (OSAEC).
 license: MIT
 metadata:
   last_verified: "2026-12-08"
@@ -73,15 +73,6 @@ Stop and flag `[NEEDS LEGAL REVIEW / LICENSE CHECK]` when an app performs any re
 - **Tamper-evident audit logs (RA 10175).** Log authentication events, privilege changes, and financial or admin actions in append-only storage.
 - **Financial account-takeover controls (RA 12010).** Payment and wallet apps must enforce step-up MFA, velocity and anomaly checks, mule/fraud reporting workflows, and temporary dispute holds.
 - **UGC and chat safety (RA 11930).** Apps with media uploads or messaging must provide user reporting, rapid moderation takedowns, CSAM screening hooks, and minor-protection defaults.
-
-## 8. Data Privacy Act quick-check (RA 10173)
-
-If `pribado` or `personal-data-protection` is not installed, verify these baseline controls in the codebase:
-
-- **Lawful basis and consent.** Collect personal data only for declared, specific purposes with affirmative consent (Sec. 12) or stricter explicit consent for Sensitive Personal Information such as government IDs, health, or biometrics (Sec. 13).
-- **Privacy notice and DPO.** Publish a clear privacy notice naming the Personal Information Controller (PIC), purposes, retention periods, data subject rights, and Data Protection Officer (DPO) contact details.
-- **Data minimization and retention.** Collect only needed fields, encrypt sensitive columns in transit and at rest, and define deletion or anonymization jobs aligned with BIR/DOLE minimums.
-- **72-hour breach notification (NPC Circular 16-03).** Maintain an incident runbook and alerting path to notify the National Privacy Commission and affected data subjects within 72 hours of knowledge of a reportable breach.
 
 ## Repo audit output format
 
